@@ -1,8 +1,6 @@
 from Bio import SeqIO
 
-
 kept=[]
-
 
 for record in SeqIO.parse("sequence.fasta","fasta"):
     seq_text=str(record.seq).upper()
